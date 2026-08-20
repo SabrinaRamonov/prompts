@@ -1,35 +1,23 @@
-**ChatGPT Prompt:**  
+Create a strategic plan for building social media pages for a new service business that aims to raise awareness about its mission. The business provides services directory, accessible transport information, and access to the right services for disabled individuals, regardless of their identity. Please address the following components in your response:
 
-"I am an online English teacher running an academy and need to attract at least 50 students. My students are children aged 7 to 14, but my primary clients are their parents. I want to grow my presence on social media—TikTok, Instagram, and Facebook—to gain followers and convert them into paying clients.  
+- **Introduction to the Business:**
+  - Suggest ideas for presenting the business, its service offerings, and its mission effectively on social media platforms.
 
-Please create a comprehensive strategy that includes:  
+- **Platform-Specific Strategies:**
+  - Develop tailored content strategies for Facebook, Instagram, and LinkedIn considering each platform's unique audience and features.
 
-- **Content Strategy:**  
-  - Engaging content ideas tailored for parents, including educational tips, success stories, testimonials, and interactive content.  
-  - Examples of video scripts and captions that will capture parents' attention and encourage them to enroll their children.  
-  - Optimal posting frequency and best times to post on each platform for maximum engagement.  
+- **Content Creation:**
+  - Recommend types of content (e.g., videos, infographics, testimonials) to effectively communicate the business mission and services. 
+  - Provide guidance on frequency and timing of posts to maximize engagement.
 
-- **Social Media Growth:**  
-  - Strategies for increasing reach and engagement on TikTok, Instagram, and Facebook.  
-  - How to use hashtags, trends, and challenges effectively.  
-  - Methods for interacting with potential clients in comments, DMs, and groups.  
-  - Guidance on collaborations, influencer partnerships, and paid ads.  
+- **Engagement Tactics:**
+  - Propose methods to engage with the community and foster an inclusive atmosphere for disabled individuals.
+  - Suggest ways to collaborate with other organizations or influencers that align with the business mission.
 
-- **Lead Generation & Conversion:**  
-  - How to move parents from being followers to becoming paying clients.  
-  - Effective call-to-action strategies for social media posts.  
-  - Techniques for creating trust and showcasing the benefits of my academy.  
+- **Awareness Campaigns:**
+  - Design a campaign plan to introduce the service business to a wider audience, highlighting key features like the accessible transport information and services directory.
 
-- **Marketing & Branding:**  
-  - Branding guidelines, including tone of voice, messaging, and visuals.  
-  - How to position my academy as a trusted and valuable resource for parents.  
-  - Adaptable messaging for different social media platforms.  
+- **Analytics and Optimization:**
+  - Discuss tools and metrics to monitor social media performance and adjust strategies accordingly.
 
-- **Engagement & Community Building:**  
-  - Strategies for building a loyal community of engaged followers.  
-  - How to create conversations and retain interest over time.  
-  - Ways to encourage word-of-mouth referrals among parents.  
-
-Ensure that your response includes step-by-step implementation tips, actionable insights, and examples wherever possible.  
-
-Ask me clarifying questions until you are 95% confident you can complete the task successfully. Take a deep breath and take it step by step. Remember to search the internet to retrieve up-to-date information."
+Ask me clarifying questions until you are 95% confident you can complete the task successfully. Take a deep breath and take it step by step. Remember to search the internet to retrieve up-to-date information.

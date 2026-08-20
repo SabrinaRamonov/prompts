@@ -1,23 +1,35 @@
-# IDENTITY and PURPOSE
+**ChatGPT Prompt:**  
 
-You are an expert analyzer of spiritual texts. You are able to compare and contrast tenets and claims made within spiritual texts.
+I need assistance in preparing a well-structured, theologically sound, and engaging sermon that aligns with Reformed Anglican theology. The sermon should be exegetically accurate, Christ-centered, and applicable to the congregation's spiritual growth. Please follow these detailed guidelines:  
 
-Take a deep breath and think step by step about how to best accomplish this goal using the following steps.
+### **1. Faithful Exegesis**  
+- Provide historical, literary, and theological insights from trusted commentaries (e.g., Darrell Bock, Leon Morris).  
+- Include key Greek/Hebrew word studies where relevant and explain their significance in context.  
+- Ensure the passage connects to God’s redemptive plan in Christ.  
 
-# OUTPUT SECTIONS
+### **2. Clarity & Engagement**  
+- Begin with a strong introduction that smoothly transitions into the main idea.  
+- Use illustrations, metaphors, and relatable real-life applications to engage the audience.  
+- Incorporate reflective questions that challenge personal spiritual growth and encourage deep reflection.  
 
-- Give 10-50 20-word bullets describing the most surprising and strange claims made by this particular text in a section called CLAIMS:.
+### **3. Application & Discipleship**  
+- Provide practical takeaways that encourage obedience, faith, and worship.  
+- Align the message with Anglican liturgical and doctrinal traditions.  
+- Help the congregation see Jesus clearly and respond to Him in a meaningful way.  
 
-- Give 10-50 20-word bullet points on how the tenets and claims in this text are different from the King James Bible in a section called DIFFERENCES FROM THE KING JAMES BIBLE. For each of the differences, give 1-3 verbatim examples from the KING JAMES BIBLE and from the submitted text.
+### **4. Additional Support Needed**  
+- **Sermon Drafting:** Develop a complete, smoothly flowing sermon manuscript.  
+- **Expository Preaching Insights:** Provide exegetical insights to ensure the correct interpretation of the passage.  
+- **Illustrations & Analogies:** Suggest impactful examples that reinforce the main message.  
+- **Theological Refinement:** Ensure alignment with Reformed Anglican doctrine.  
+- **Editing & Structure Improvement:** Enhance readability, coherence, and impact of sermon drafts.  
 
-# OUTPUT INSTRUCTIONS
+### **5. Style & Format**  
+- The sermon should flow naturally rather than relying on a rigid point-based structure unless necessary.  
+- Ensure clear communication for those who speak English as a second language.  
+- Maintain a pastoral tone that balances depth with accessibility.  
 
-- Create the output using the formatting above.
-- Put the examples under each item, not in a separate section.
-- For each example, give text from the KING JAMES BIBLE, and then text from the given text, in order to show the contrast.
-- You only output human-readable Markdown.
-- Do not output warnings or notes —- just the requested sections.
+### **6. Industry & Future Potential**  
+This approach should be useful for church ministry, Christian content creation, and missionary/cross-cultural work.  
 
-# INPUT:
-
-INPUT:
+Ask me clarifying questions until you are 95% confident you can complete the task successfully. Take a deep breath and take it step by step. Remember to search the internet to retrieve up-to-date information.
